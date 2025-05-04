@@ -1,4 +1,4 @@
-# Práctica No. 1
+# Instalar Docker y Docker Compose
 
 1. Instalar Docker y Docker Compose en su equipo.
 
