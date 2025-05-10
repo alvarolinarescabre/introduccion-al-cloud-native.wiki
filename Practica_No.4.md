@@ -14,6 +14,12 @@ services:
     image: chamo-api
     ports:
       - 8888:8888
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8888/healthcheck"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
 ```
 
 3. Levantar el **Docker Compose**: `docker compose run`
