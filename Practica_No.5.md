@@ -59,5 +59,8 @@ volumes:
 
 5. Detenemos el **Docker Compose** `docker compose down`
 
-**NOTA**: User `chamo` Password ` chamo`
+**NOTA**: 
+
+> User: `chamo`
+  Password: `chamo`
 
