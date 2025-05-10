@@ -9,7 +9,7 @@ services:
   # Application service
   web:
     build:
-      context: ./fantasy-library-fastapi/
+      context: ./fantasy-library-fastapi/.
       args:
         requirements_file: requirements.txt
     stdin_open: true
@@ -18,9 +18,6 @@ services:
       - "8000:8000"
     environment:
       DB_URL: mongodb://root:root@mongodb/fantasy_library?authSource=admin
-    volumes:
-      - ./app:/app
-      - ./data:/data
     depends_on:
       - mongodb
     restart: always
@@ -44,10 +41,9 @@ services:
       MONGO_INITDB_DATABASE: fantasy_library
     volumes:
       - mongo_data:/data/db
-      - ./mongo-entrypoint:/docker-entrypoint-initdb.d
+      - ./fantasy-library-fastapi/mongo-entrypoint:/docker-entrypoint-initdb.d
     networks:
       - app-network
-
 
 networks:
   app-network:
@@ -62,3 +58,6 @@ volumes:
 4. Navegamos en `http://localhost:8000` y revisamos que funciona el API
 
 5. Detenemos el **Docker Compose** `docker compose down`
+
+**NOTA**: User `chamo` Password ` chamo`
+
