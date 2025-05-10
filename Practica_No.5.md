@@ -55,7 +55,7 @@ volumes:
 
 3. Ejecutamos `docker compose up`
 
-4. Navegamos en `http://localhost:8000` y revisamos que funciona el API
+4. Navegamos en `http://localhost:8000/docs` y revisamos que funciona el API
 
 5. Detenemos el **Docker Compose** `docker compose down`
 
