@@ -70,7 +70,7 @@ docker build . -t webserver
 ```yaml
 services:
   nginx:
-    image: custom-nginx:0.1
+    image: webserver
     ports:
       - 8080:80
     volumes:
