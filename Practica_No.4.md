@@ -10,7 +10,7 @@
 services:
   chamo-api:
     build:
-      context: ./chamo_api/.
+      context: .
     image: chamo-api
     ports:
       - 8888:8888
