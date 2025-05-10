@@ -9,7 +9,7 @@ services:
   # Application service
   web:
     build:
-      context: .
+      context: ./fantasy-library-fastapi/
       args:
         requirements_file: requirements.txt
     stdin_open: true
