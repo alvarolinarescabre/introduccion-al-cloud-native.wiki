@@ -69,6 +69,6 @@ volumes:
 
 **NOTA**: 
 
->  User: `chamo`
->  Password: `chamo`
+- User: `chamo`
+- Password: `chamo`
 
