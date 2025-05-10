@@ -8,7 +8,9 @@
 
 ```yaml
 services:
-  nginx:
+  chamo-api:
+    build: 
+      context: ./app/
     image: chamo-api
     ports:
       - 8888:8888
