@@ -67,7 +67,7 @@ volumes:
 
 9. Detenemos el **Docker Compose** `docker compose down`
 
-**NOTA**: 
+**NOTA**: Información del Login de la API:
 
 - User: `chamo`
 - Password: `chamo`
