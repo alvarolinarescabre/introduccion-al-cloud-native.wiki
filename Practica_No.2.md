@@ -51,7 +51,7 @@ http {
 <!DOCTYPE html>
 <html>
     <head>
-        <title>Hola Docker Compose/title>
+        <title>Hola Docker Compose</title>
     </head>
     <body>
         <p>Hola Docker Compose!!!</p>
