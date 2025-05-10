@@ -1,6 +1,6 @@
 # Práctica No.4
 
-## Ahora vamos a crear un **Docker Compose** que construya nuestra imagen, basada en el desarrollo anterior de **Chamo API**.
+### Ahora vamos a crear un **Docker Compose** que construya nuestra imagen, basada en el desarrollo anterior de **Chamo API**.
 
 1. Crear un `docker-compose.yaml` según lo siguiente:
 
