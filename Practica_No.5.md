@@ -57,10 +57,18 @@ volumes:
 
 4. Navegamos en `http://localhost:8000/docs` y revisamos que funciona el API
 
-5. Detenemos el **Docker Compose** `docker compose down`
+5. Cree dos libros que quiera con el método **POST** 
+
+6. Consulte todos los libros creados
+
+7. Consulte un libro creado
+
+8. Elimine uno de los libros creados
+
+9. Detenemos el **Docker Compose** `docker compose down`
 
 **NOTA**: 
 
-> User: `chamo`
-  Password: `chamo`
+>  User: `chamo`
+>  Password: `chamo`
 
