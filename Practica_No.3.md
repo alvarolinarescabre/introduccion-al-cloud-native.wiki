@@ -4,7 +4,7 @@
 
 2. Crear la imagen **Docker**
 
-3. Crear un **Docker Compose** que levante la aplicación en el puerto **8888**
+3. Crear un **Docker Compose** que levante la aplicación en el puerto **8080**
 
 ```yaml
 services:
@@ -13,10 +13,10 @@ services:
       context: ./app/
     image: chamo-api
     ports:
-      - 8888:8888
+      - 8080:8080
 ```
 
-4. Probar la API `http://localhost:8888/docs`
+4. Probar la API `http://localhost:8080/docs`
 
 5. Detener el **Docker Compose**. 
 
