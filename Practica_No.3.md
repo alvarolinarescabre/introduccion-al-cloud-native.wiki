@@ -1,6 +1,6 @@
 # Práctica No. 3
 
-1. Basado en la [**Counter HREF 10 Sites API - Go Develop**](https://github.com/alvarolinarescabre/huma-counter-href-10-sites)
+1. Basado en la [**Counter HREF 10 Sites API - JavaScript Develop**](https://github.com/alvarolinarescabre/fastify-counter-href-10-sites)
 
 2. Crear la imagen **Docker**
 
